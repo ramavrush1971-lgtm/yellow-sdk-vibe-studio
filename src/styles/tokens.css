@@ -1,0 +1,23 @@
+:root {
+  --canvas: #f6efe2;
+  --canvas-strong: #efe1cb;
+  --panel: rgba(255, 252, 246, 0.84);
+  --panel-strong: rgba(253, 248, 240, 0.94);
+  --line: rgba(74, 58, 32, 0.16);
+  --ink: #21180f;
+  --ink-soft: #5e503b;
+  --ink-muted: #7a6b53;
+  --gold: #e2b44b;
+  --gold-deep: #b57914;
+  --teal: #0f766e;
+  --coral: #b85a37;
+  --danger: #9d3f2c;
+  --shadow-lg: 0 30px 90px rgba(44, 31, 10, 0.14);
+  --shadow-md: 0 16px 40px rgba(44, 31, 10, 0.1);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --display: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --body: 'Aptos', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --mono: 'Cascadia Code', 'Consolas', monospace;
+}
